@@ -1,0 +1,17 @@
+{
+  "name": "pomelo-ledger",
+  "version": "1.0.0",
+  "description": "柚子记账：一个小的个人记账库和命令行",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pomelo": "cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
