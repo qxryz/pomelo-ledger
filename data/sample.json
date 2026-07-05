@@ -1,0 +1,164 @@
+{
+  "timezone": "Asia/Shanghai",
+  "budgets": {
+    "餐饮": 1500,
+    "交通": 300,
+    "娱乐": 400
+  },
+  "entries": [
+    {
+      "id": "e001",
+      "date": "2026-01-03T09:10:00+08:00",
+      "kind": "income",
+      "category": "工资",
+      "amount": 8000,
+      "note": "一月工资"
+    },
+    {
+      "id": "e002",
+      "date": "2026-01-04T12:20:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 36
+    },
+    {
+      "id": "e003",
+      "date": "2026-01-08T08:40:00+08:00",
+      "kind": "expense",
+      "category": "交通",
+      "amount": 12.5
+    },
+    {
+      "id": "e004",
+      "date": "2026-01-15T19:30:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 128.8,
+      "note": "朋友聚餐"
+    },
+    {
+      "id": "e005",
+      "date": "2026-01-20T21:00:00+08:00",
+      "kind": "expense",
+      "category": "娱乐",
+      "amount": 60
+    },
+    {
+      "id": "e006",
+      "date": "2026-01-28T13:05:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 45.5
+    },
+    {
+      "id": "e007",
+      "date": "2026-02-02T10:00:00+08:00",
+      "kind": "income",
+      "category": "工资",
+      "amount": 8000
+    },
+    {
+      "id": "e008",
+      "date": "2026-02-03T18:45:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 88
+    },
+    {
+      "id": "e009",
+      "date": "2026-02-10T08:20:00+08:00",
+      "kind": "expense",
+      "category": "交通",
+      "amount": 30
+    },
+    {
+      "id": "e010",
+      "date": "2026-02-14T20:00:00+08:00",
+      "kind": "expense",
+      "category": "娱乐",
+      "amount": 199,
+      "note": "电影加晚饭"
+    },
+    {
+      "id": "e011",
+      "date": "2026-02-20T12:30:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 75.5
+    },
+    {
+      "id": "e012",
+      "date": "2026-02-25T16:00:00+08:00",
+      "kind": "income",
+      "category": "兼职",
+      "amount": 500
+    },
+    {
+      "id": "e013",
+      "date": "2026-03-01T00:30:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 23.5,
+      "note": "夜宵"
+    },
+    {
+      "id": "e014",
+      "date": "2026-03-02T09:00:00+08:00",
+      "kind": "income",
+      "category": "工资",
+      "amount": 8000
+    },
+    {
+      "id": "e015",
+      "date": "2026-03-05T08:10:00+08:00",
+      "kind": "expense",
+      "category": "交通",
+      "amount": 18
+    },
+    {
+      "id": "e016",
+      "date": "2026-03-12T19:00:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 156
+    },
+    {
+      "id": "e017",
+      "date": "2026-03-18T20:30:00+08:00",
+      "kind": "expense",
+      "category": "娱乐",
+      "amount": 80
+    },
+    {
+      "id": "e018",
+      "date": "2026-03-27T12:15:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 64.5
+    },
+    {
+      "id": "e019",
+      "date": "2026-04-02T12:00:00+08:00",
+      "kind": "expense",
+      "category": "餐饮",
+      "amount": 19.99,
+      "note": "午饭, 两份"
+    },
+    {
+      "id": "e020",
+      "date": "2026-04-05T20:10:00+08:00",
+      "kind": "expense",
+      "category": "娱乐",
+      "amount": 4.35,
+      "note": "电影\"小票\"补差价"
+    },
+    {
+      "id": "e021",
+      "date": "2026-04-09T10:00:00+08:00",
+      "kind": "expense",
+      "category": "交通",
+      "amount": 8.2,
+      "note": "第一行\n第二行"
+    }
+  ]
+}
