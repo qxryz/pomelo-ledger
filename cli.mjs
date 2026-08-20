@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { writeFileSync, readFileSync } from 'node:fs';
+import { budgetReport } from './src/budget.mjs';
 import { fromCsv, toCsv } from './src/csv.mjs';
 import { entriesOfMonth, monthlyTotals } from './src/dates.mjs';
 import { addEntry, balance, loadLedger, saveLedger } from './src/ledger.mjs';
@@ -10,9 +11,12 @@ const HELP = [
   '',
   '  add     <账本> --amount 12.5 --kind expense|income --category 餐饮 [--date 2026-03-01] [--note 备注]',
   '  report  <账本> [--month 2026-03]',
+  '  budget  <账本> --month 2026-03',
   '  export  <账本> [--out 文件]',
   '  import  <账本> --from 文件.csv',
 ].join('\n');
+
+const STATUS = { ok: '正常', near: '接近', over: '超支' };
 
 function parseArgs(argv) {
   const [command, file, ...rest] = argv;
@@ -45,6 +49,14 @@ const commands = {
     });
     if (!options.month) lines.push('合计  结余 ' + formatCents(balance(ledger).netCents));
     return lines.join('\n');
+  },
+
+  budget({ file, options }) {
+    if (!options.month || options.month === true) throw new Error('要写 --month 2026-03');
+    const ledger = loadLedger(file);
+    return budgetReport(ledger, options.month)
+      .map(row => row.category + '  已用 ' + formatCents(row.spentCents) + ' / 预算 ' + formatCents(row.budgetCents) + '  ' + STATUS[row.status])
+      .join('\n') || '这个账本没有设预算';
   },
 
   export({ file, options }) {

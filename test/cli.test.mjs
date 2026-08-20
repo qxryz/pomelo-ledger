@@ -25,6 +25,12 @@ test('add 然后 report', () => {
   assert.match(result.stdout, /支出 ¥12\.50/);
 });
 
+test('budget: 打印每个分类的状态', () => {
+  const result = run('budget', sample, '--month', '2026-02');
+  assert.equal(result.status, 0);
+  assert.match(result.stdout, /餐饮 {2}已用 ¥163\.50 \/ 预算 ¥1,500\.00 {2}正常/);
+});
+
 test('export 到文件再 import', () => {
   const dir = workDir();
   const copy = path.join(dir, 'a.json');

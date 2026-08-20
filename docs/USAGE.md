@@ -23,6 +23,14 @@ node cli.mjs report my.json              # 每个月一行，最后是总结余
 node cli.mjs report my.json --month 2026-03
 ```
 
+## budget
+
+```sh
+node cli.mjs budget my.json --month 2026-03
+```
+
+每个有预算的分类显示已用、预算、状态（正常 / 接近 / 超支）。花到九成算「接近」，超过预算才算「超支」，刚好用完不算。
+
 ## export / import
 
 ```sh
