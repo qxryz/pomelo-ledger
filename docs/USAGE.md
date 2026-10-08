@@ -39,3 +39,9 @@ node cli.mjs import other.json --from my.csv
 ```
 
 CSV 的列是 `id,date,kind,category,amount,note`。
+
+## 常见问题
+
+- 账本放哪都行，命令里写路径就好。
+- 备注里想写逗号、引号都可以。
+- 想把几个账本合到一起：先 `export` 再 `import`。
