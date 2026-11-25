@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { writeFileSync, readFileSync } from 'node:fs';
 import { budgetReport } from './src/budget.mjs';
-import { fromCsv, toCsv } from './src/csv.mjs';
+import { fromCsv, toCsv, toJson } from './src/csv.mjs';
 import { entriesOfMonth, monthlyTotals } from './src/dates.mjs';
 import { addEntry, balance, loadLedger, saveLedger } from './src/ledger.mjs';
 import { formatCents } from './src/money.mjs';
@@ -12,7 +12,7 @@ const HELP = [
   '  add     <账本> --amount 12.5 --kind expense|income --category 餐饮 [--date 2026-03-01] [--note 备注]',
   '  report  <账本> [--month 2026-03]',
   '  budget  <账本> --month 2026-03',
-  '  export  <账本> [--out 文件]',
+  '  export  <账本> [--json] [--out 文件]',
   '  import  <账本> --from 文件.csv',
 ].join('\n');
 
@@ -61,7 +61,7 @@ const commands = {
 
   export({ file, options }) {
     const ledger = loadLedger(file);
-    const text = toCsv(ledger.entries);
+    const text = options.json ? toJson(ledger.entries) : toCsv(ledger.entries);
     if (options.out) { writeFileSync(options.out, text); return '已写入 ' + options.out; }
     return text;
   },
