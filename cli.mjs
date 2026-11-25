@@ -12,7 +12,7 @@ const HELP = [
   '  add     <账本> --amount 12.5 --kind expense|income --category 餐饮 [--date 2026-03-01] [--note 备注]',
   '  report  <账本> [--month 2026-03]',
   '  budget  <账本> --month 2026-03',
-  '  export  <账本> [--out 文件]',
+  '  export  <账本> [--month 2026-03] [--out 文件]',
   '  import  <账本> --from 文件.csv',
 ].join('\n');
 
@@ -61,7 +61,8 @@ const commands = {
 
   export({ file, options }) {
     const ledger = loadLedger(file);
-    const text = toCsv(ledger.entries);
+    const entries = options.month ? entriesOfMonth(ledger, options.month) : ledger.entries;
+    const text = toCsv(entries);
     if (options.out) { writeFileSync(options.out, text); return '已写入 ' + options.out; }
     return text;
   },
