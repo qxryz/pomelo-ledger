@@ -2,20 +2,26 @@ import { entriesOfMonth } from './dates.mjs';
 import { expenseByCategory } from './ledger.mjs';
 import { toCents } from './money.mjs';
 
-/** 花的钱超过预算了吗。刚好用完不算超支。 */
+// 预算状态只在这里算一次，isOver / isNear / checkBudget 共用。
+function level(spentCents, budgetCents) {
+  if (budgetCents <= 0) return spentCents > 0 ? 'over' : 'ok';
+  if (spentCents >= budgetCents) return 'over';
+  return spentCents * 10 >= budgetCents * 9 ? 'near' : 'ok';
+}
+
+/** 花的钱超过预算了吗。 */
 export function isOver(spentCents, budgetCents) {
-  return spentCents > budgetCents;
+  return level(spentCents, budgetCents) === 'over';
 }
 
 /** 已经花到预算的九成或以上、但还没超。 */
 export function isNear(spentCents, budgetCents) {
-  return !isOver(spentCents, budgetCents) && spentCents * 10 >= budgetCents * 9;
+  return level(spentCents, budgetCents) === 'near';
 }
 
 /** 返回 { status: 'ok' | 'near' | 'over', remainingCents }。 */
 export function checkBudget(spentCents, budgetCents) {
-  const status = isOver(spentCents, budgetCents) ? 'over' : isNear(spentCents, budgetCents) ? 'near' : 'ok';
-  return { status, remainingCents: budgetCents - spentCents };
+  return { status: level(spentCents, budgetCents), remainingCents: budgetCents - spentCents };
 }
 
 /** 某个月每个有预算的分类：[{ category, budgetCents, spentCents, status, remainingCents }]。 */
