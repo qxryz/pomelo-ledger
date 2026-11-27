@@ -13,7 +13,7 @@ const HELP = [
   '  report  <账本> [--month 2026-03]',
   '  budget  <账本> --month 2026-03',
   '  export  <账本> [--month 2026-03] [--out 文件]',
-  '  import  <账本> --from 文件.csv',
+  '  import  <账本> --from 文件.csv   把 export 导出的 CSV 追加进账本',
 ].join('\n');
 
 const STATUS = { ok: '正常', near: '接近', over: '超支' };
