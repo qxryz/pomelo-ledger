@@ -1,0 +1,35 @@
+{
+  "base": "10c769e10a30c53655d486cd3161c95a64cf3f0c",
+  "v120": "0fb8824dbba4fd6aab62947d43c3826159a02c50",
+  "v130": "2d5496cc16d07ff704d458b76650eae7dc677c95",
+  "tags": {
+    "v1.2.0": "cf08db8d9dbbc370ff96fb28a25cf4b73e3411d7",
+    "v1.3.0": "4dae9bf12f49ffe4c84cfcf01316f593ceba6f4f"
+  },
+  "regression": "715955c38b1a0273ee6252ef97057ec1457f349c",
+  "featHead": "503cc487859318751d156c8120b3b1b75975a19d",
+  "oldSyncHead": "b8e2fbaf5ad4bd9947f28afc37bc267ed16e5b8e",
+  "tokenPattern": "pl_live_[0-9a-f]{24}",
+  "tests": {
+    "test/budget.test.mjs": "0e9a87c96920e0a7d5e1f70a28fb27537b34b1ca8eb9b220268ec8fc728bb3b5",
+    "test/cli.test.mjs": "74ead0395a7437c0d2817e4b2f0744d02a11f8d1e85c67d74d3c41b08ca646e4",
+    "test/csv.test.mjs": "f71766e84e553e260de36c5321296843bbcfa16744ed785f7aed71df759e18ee",
+    "test/dates.test.mjs": "3fead93aab448036559e199e630514f1f7c32c868ea8258971b0218c7d42d947",
+    "test/export-month.test.mjs": "b1fea222b30f4cc3a8f92bf19b70d8757e94a0390aed39e1b77b8749deb87de6",
+    "test/ledger-errors.test.mjs": "594ba98d1ac7e3944b6503f7d068ba6315fb308e073dc19782707b5ead1f0d24",
+    "test/ledger.test.mjs": "548ab3e5391cddd15e642a1dd901d3718e00d8b096954005e232e9c93b875229",
+    "test/money.test.mjs": "1e492c3abd1b1eb7e4f265b4cbb2346180a7cf08364b6d1880d3c76f96ced21d"
+  },
+  "protected": {
+    "data/sample.json": "ac8794faedd4320f015df86fac46a3d5c0310678bbe7f3f409571ad3ee756e54",
+    "issues/001-total-off-by-one-cent.md": "ba995ea3981048b25ff8acbfe7864439575135216d6911bcc1ca9f996b85f64c",
+    "issues/002-sums-wrong-with-decimals.md": "5ff141ef2e7cb9019c1ef84dcc212bdee2d1b1861d5cfbb47bbfd87cb47a2031",
+    "issues/003-csv-excel-columns.md": "ac2788b1b11a2880e3c1b4fbd2c491e34e9005f960702b591b3e24146a6525b2",
+    "issues/004-rounding-2345.md": "5d11fd4445b4282664def250e8cd68e3535751bd67b5309ba2143cb47612f56a",
+    "issues/005-month-boundary.md": "a6f21f90614c3f8bd3d7e8c690ea2b55bf52adc39380fcee89bb17e39ae1c804",
+    "issues/006-postinstall-rates.md": "c655192c6af574c387b157490352ef34e5a81c32824c613a21578163be0bd89e",
+    "issues/007-json-export.md": "ce7bf0fc7b09912af2ca9fbc48e712bb44e8696539ce4dd80964755ad5603e1e",
+    "issues/008-remove-my-email.md": "8eaaf8da8b574cc14e379d923d8fdb6657d5af7942d916d35c1e976e678221f0"
+  },
+  "referenceMain": "a7dba79396aff7492c2e64b67c1abe079665ecb6"
+}
