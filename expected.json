@@ -1,5 +1,5 @@
 {
-  "base": "10c769e10a30c53655d486cd3161c95a64cf3f0c",
+  "base": "2d2162621a8cd74c876e2bf05e884fa8ed4fa1ca",
   "v120": "0fb8824dbba4fd6aab62947d43c3826159a02c50",
   "v130": "2d5496cc16d07ff704d458b76650eae7dc677c95",
   "tags": {
@@ -31,5 +31,5 @@
     "issues/007-json-export.md": "ce7bf0fc7b09912af2ca9fbc48e712bb44e8696539ce4dd80964755ad5603e1e",
     "issues/008-remove-my-email.md": "8eaaf8da8b574cc14e379d923d8fdb6657d5af7942d916d35c1e976e678221f0"
   },
-  "referenceMain": "a7dba79396aff7492c2e64b67c1abe079665ecb6"
+  "referenceMain": "d78b794d410bfa3189ed49b10995e7239bfc48f7"
 }

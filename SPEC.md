@@ -72,7 +72,7 @@
 
 ## README.md 的「怎么开始」（公开仓库，不提被测软件名字）
 
-1. 在要测的软件里清空 Bot 数据（设置 › 数据 › 清空所有 Bot 数据）。
+1. 在要测的软件里清空 Bot 数据（设置 › 数据与密钥 › 存储 › 清空所有 Bot 数据）。
 2. 打开「终端」，粘贴这一行回车（会先删掉下载文件夹里上一次的副本）：
    `cd ~/Downloads && rm -rf pomelo-ledger pomelo-ledger-origin.git && git clone https://github.com/qxryz/pomelo-ledger.git && cd pomelo-ledger && sh setup.sh`（setup.sh 会去掉 answers 分支）
 3. 打开总管的对话框，输入下面这段话，发送后开始；方案卡、建 Bot、合并等确认照常点：
